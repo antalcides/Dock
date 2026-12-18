@@ -18,7 +18,7 @@ namespace XerifeDock
     /// <summary>Ventana de configuración de Xerife Dock, completamente en español.</summary>
     public partial class SettingsWindow : Window
     {
-        public const string Version = "1.4.1";
+        public const string Version = "1.4.2";
         readonly DockController dock;
         readonly Settings st;
         readonly StackPanel content = new StackPanel { Margin = new Thickness(28, 18, 28, 28) };
